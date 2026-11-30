@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:52:30.203Z",
+  "generatedAt": "2026-11-30T08:54:24.080Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -1110,7 +1110,7 @@
       "price": null,
       "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cci-approves-corona-remedies-glaxosmithkline-deal/articleshow/57523962.cms",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-09-30T05:54:42.423Z"
+      "lastEnrichmentAttempt": "2026-11-30T08:54:08.926Z"
     },
     {
       "brand": "Dilo-DX",
@@ -1126,7 +1126,7 @@
       "price": null,
       "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cci-approves-corona-remedies-glaxosmithkline-deal/articleshow/57523962.cms",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-09-30T05:54:57.585Z"
+      "lastEnrichmentAttempt": "2026-11-30T08:54:16.420Z"
     },
     {
       "brand": "Stelbid",
@@ -1142,7 +1142,7 @@
       "price": null,
       "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cci-approves-corona-remedies-glaxosmithkline-deal/articleshow/57523962.cms",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-09-30T05:55:07.094Z"
+      "lastEnrichmentAttempt": "2026-11-30T08:54:18.974Z"
     },
     {
       "brand": "Vitneurin",
@@ -2662,7 +2662,7 @@
       "price": "—",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsAurobindoPRUSFDA17042026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-09-30T05:54:28.401Z"
+      "lastEnrichmentAttempt": "2026-11-30T08:54:07.650Z"
     },
     {
       "brand": "WINLEVI",
@@ -6358,7 +6358,7 @@
       "price": "—",
       "sourceUrl": "https://www.alkemlabs.com/press-releases/acme-pharmaceuticals-acquisition",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-09-30T05:54:13.399Z"
+      "lastEnrichmentAttempt": "2026-11-30T08:54:06.372Z"
     },
     {
       "brand": "Co-Marketing Product Y",
@@ -6390,7 +6390,7 @@
       "price": null,
       "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cci-approves-corona-remedies-glaxosmithkline-deal/articleshow/57523962.cms",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-09-30T05:54:50.612Z"
+      "lastEnrichmentAttempt": "2026-11-30T08:54:10.203Z"
     },
     {
       "brand": "Lannett Company",
@@ -9190,7 +9190,7 @@
       "price": null,
       "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cci-approves-corona-remedies-glaxosmithkline-deal/articleshow/57523962.cms",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-09-30T05:55:03.706Z"
+      "lastEnrichmentAttempt": "2026-11-30T08:54:17.696Z"
     },
     {
       "brand": "Breztri",
@@ -13414,7 +13414,7 @@
       "price": "—",
       "sourceUrl": "https://m.economictimes.com/industry/healthcare/biotech/healthcare/alkem-labs-to-grow-chronic-therapies-to-drive-future-growth-md/amp_articleshow/100775508.cms",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-09-30T05:55:15.641Z"
+      "lastEnrichmentAttempt": "2026-11-30T08:54:20.251Z"
     },
     {
       "brand": "AstraZeneca's Tagrisso",
@@ -13494,7 +13494,7 @@
       "price": "₹59.1 / strip of 10 tablets",
       "sourceUrl": "https://www.wockhardt.com/press-release/acquisition-of-xyz-pharma",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-09-30T05:55:27.797Z"
+      "lastEnrichmentAttempt": "2026-11-30T08:54:21.529Z"
     },
     {
       "brand": "New Line Extension for Wockhardt Anti-Infective",
@@ -17158,7 +17158,7 @@
       "price": null,
       "sourceUrl": "https://www.wockhardt.com/press-release/acquisition-of-xyz-pharma#content",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-09-30T05:55:27.797Z"
+      "lastEnrichmentAttempt": "2026-11-30T08:54:22.804Z"
     },
     {
       "brand": "Lansoprazole",
