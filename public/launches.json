@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:54:24.080Z",
+  "generatedAt": "2026-12-01T16:31:26.576Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -470,7 +470,7 @@
       "price": "₹33.4 / strip of 10 tablets",
       "sourceUrl": "https://sunpharma.com/wp-content/uploads/2023/09/Press-Release-Sun-Pharma-and-Pharmazz-Inc.-licensing-agreement-for-Sovateltide-in-India.pdf",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-01T06:28:46.838Z"
+      "lastEnrichmentAttempt": "2026-12-01T16:31:22.907Z"
     },
     {
       "brand": "Molxvir",
@@ -518,7 +518,7 @@
       "price": "₹21.7 / strip of 10 tablets",
       "sourceUrl": "https://www.thehindubusinessline.com/companies/corona-remedies-acquires-2-brands-from-abbott-india/article62303595.ece",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-01T06:28:50.870Z"
+      "lastEnrichmentAttempt": "2026-12-01T16:31:24.126Z"
     },
     {
       "brand": "Product A",
@@ -1158,7 +1158,7 @@
       "price": null,
       "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cci-approves-corona-remedies-glaxosmithkline-deal/articleshow/57523962.cms",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-01T06:28:34.941Z"
+      "lastEnrichmentAttempt": "2026-12-01T16:31:21.685Z"
     },
     {
       "brand": "Mastihal",
@@ -1174,7 +1174,7 @@
       "price": "Rs 154 / strip",
       "sourceUrl": "https://www.mankindpharma.com/products/mastihal-launch/",
       "buyer": "Mankind Pharma",
-      "lastEnrichmentAttempt": "2026-10-01T06:29:00.708Z"
+      "lastEnrichmentAttempt": "2026-12-01T16:31:25.357Z"
     },
     {
       "brand": "Softra",
@@ -9222,7 +9222,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/abbott-launches-14-valent-pneumococcal-conjugate-vaccine-pcv-14-that-offers-broadest-protection-for-children-against-pneumococcal-bacterial-infections.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-01T06:28:21.296Z"
+      "lastEnrichmentAttempt": "2026-12-01T16:31:19.245Z"
     },
     {
       "brand": "Wockhardt's New Biosimilar",
@@ -9254,7 +9254,7 @@
       "price": "—",
       "sourceUrl": "https://www.wockhardt.com/press-releases/acquisition-of-xyz-pharma",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-01T06:28:27.907Z"
+      "lastEnrichmentAttempt": "2026-12-01T16:31:20.466Z"
     },
     {
       "brand": "Lannett Company LLC",
@@ -17238,7 +17238,7 @@
       "price": "—",
       "sourceUrl": "https://www.lupin.com/media/press-releases/lupin-receives-tentative-approval-from-u-s-fda-for-novel-apixaban-oral-suspension",
       "buyer": "Lupin",
-      "lastEnrichmentAttempt": "2026-10-01T06:27:20.611Z"
+      "lastEnrichmentAttempt": "2026-12-01T16:31:14.358Z"
     },
     {
       "brand": "Metoprolol Tartrate",
@@ -17270,7 +17270,7 @@
       "price": null,
       "sourceUrl": "https://www.aurobindo.com/media/press-releases/onco-biosimilar-6-acquisition",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-01T06:28:02.488Z"
+      "lastEnrichmentAttempt": "2026-12-01T16:31:15.581Z"
     },
     {
       "brand": "Aurobindo Diabetic Care Kit",
@@ -17286,7 +17286,7 @@
       "price": "Rs 499 / kit",
       "sourceUrl": "https://www.aurobindo.com/media/press-releases/diabetic-care-kit-launch",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-01T06:28:02.488Z"
+      "lastEnrichmentAttempt": "2026-12-01T16:31:16.802Z"
     },
     {
       "brand": "Acquisition of ABC Pharmaceuticals",
@@ -17302,7 +17302,7 @@
       "price": "null",
       "sourceUrl": "https://www.wockhardt.com/news/acquisition-abc-pharma",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-01T06:28:19.789Z"
+      "lastEnrichmentAttempt": "2026-12-01T16:31:18.025Z"
     },
     {
       "brand": "Seciera™",
