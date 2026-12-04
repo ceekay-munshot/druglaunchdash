@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T18:32:43.508Z",
+  "generatedAt": "2026-12-04T02:49:38.967Z",
   "moleculeCount": 35,
   "molecules": {
     "Empagliflozin": {
-      "lastCheckedAt": "2026-12-01T18:31:48.064Z",
+      "lastCheckedAt": "2026-12-04T02:48:44.480Z",
       "events": [
         {
           "headline": "Mankind Pharma launches generic empagliflozin in India",
@@ -337,7 +337,7 @@
       "lastError": "Firecrawl 401 for \"Empagliflozin\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Dapagliflozin": {
-      "lastCheckedAt": "2026-12-01T18:31:49.813Z",
+      "lastCheckedAt": "2026-12-04T02:48:46.241Z",
       "events": [
         {
           "headline": "The DAPA Saga in the Indian Courts",
@@ -655,7 +655,7 @@
       "lastError": "Firecrawl 401 for \"Dapagliflozin\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Linagliptin": {
-      "lastCheckedAt": "2026-12-01T18:31:51.382Z",
+      "lastCheckedAt": "2026-12-04T02:48:47.794Z",
       "events": [
         {
           "headline": "Understanding the Legal Battle Over LINAGLIPTIN: A Case ...",
@@ -1021,7 +1021,7 @@
       "lastError": "Firecrawl 401 for \"Linagliptin\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Saxagliptin": {
-      "lastCheckedAt": "2026-12-01T18:31:52.947Z",
+      "lastCheckedAt": "2026-12-04T02:48:49.344Z",
       "events": [
         {
           "headline": "Indian Patent Office rejects compulsory license application for ...",
@@ -1267,7 +1267,7 @@
       "lastError": "Firecrawl 401 for \"Saxagliptin\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Liraglutide": {
-      "lastCheckedAt": "2026-12-01T18:31:54.515Z",
+      "lastCheckedAt": "2026-12-04T02:48:50.894Z",
       "events": [
         {
           "headline": "CDSCO approval granted for Liraglutide drug",
@@ -1569,7 +1569,7 @@
       "lastError": "Firecrawl 401 for \"Liraglutide\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Semaglutide (oral)": {
-      "lastCheckedAt": "2026-12-01T18:31:56.080Z",
+      "lastCheckedAt": "2026-12-04T02:48:52.444Z",
       "events": [
         {
           "headline": "Semaglutide Injection vs Tablet India 2026 | Efficacy & Price",
@@ -1583,7 +1583,7 @@
       "lastError": "Firecrawl 401 for \"Semaglutide (oral)\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Apixaban": {
-      "lastCheckedAt": "2026-12-01T18:31:57.648Z",
+      "lastCheckedAt": "2026-12-04T02:48:53.998Z",
       "events": [
         {
           "headline": "India denies Bristol Myers' request for injunction regarding apixaban patent",
@@ -1893,7 +1893,7 @@
       "lastError": "Firecrawl 401 for \"Apixaban\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Ticagrelor": {
-      "lastCheckedAt": "2026-12-01T18:31:59.215Z",
+      "lastCheckedAt": "2026-12-04T02:48:55.548Z",
       "events": [
         {
           "headline": "[PDF] press-release-ticagrelor-tablets.pdf - Alembic Pharmaceutical",
@@ -2171,7 +2171,7 @@
       "lastError": "Firecrawl 401 for \"Ticagrelor\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Sacubitril/Valsartan": {
-      "lastCheckedAt": "2026-12-01T18:32:00.781Z",
+      "lastCheckedAt": "2026-12-04T02:48:57.099Z",
       "events": [
         {
           "headline": "Novartis v. Torrent: Consent Judgment in Heart Drug Patent Case",
@@ -2377,7 +2377,7 @@
       "lastError": "Firecrawl 401 for \"Sacubitril/Valsartan\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Edoxaban": {
-      "lastCheckedAt": "2026-12-01T18:32:02.348Z",
+      "lastCheckedAt": "2026-12-04T02:48:58.651Z",
       "events": [
         {
           "headline": "[PDF] List of New Drugs approved in the year 2025 till date - CDSCO",
@@ -2559,7 +2559,7 @@
       "lastError": "Firecrawl 401 for \"Edoxaban\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Ibrutinib": {
-      "lastCheckedAt": "2026-12-01T18:32:03.914Z",
+      "lastCheckedAt": "2026-12-04T02:49:00.200Z",
       "events": [
         {
           "headline": "The Ibrutinib saga: Delhi High Court restrains generics from ... - Lexology",
@@ -2789,7 +2789,7 @@
       "lastError": "Firecrawl 401 for \"Ibrutinib\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Palbociclib": {
-      "lastCheckedAt": "2026-12-01T18:32:05.481Z",
+      "lastCheckedAt": "2026-12-04T02:49:01.749Z",
       "events": [
         {
           "headline": "Buy Generic Ibrance (palbociclib) – FDA cGMP Manufacturer",
@@ -3315,7 +3315,7 @@
       "lastError": "Firecrawl 401 for \"Palbociclib\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Pomalidomide": {
-      "lastCheckedAt": "2026-12-01T18:32:07.505Z",
+      "lastCheckedAt": "2026-12-04T02:49:03.299Z",
       "events": [
         {
           "headline": "[PDF] Press Release - Eugia Pharma announces launch of Pomalidomide ...",
@@ -3769,7 +3769,7 @@
       "lastError": "Firecrawl 401 for \"Pomalidomide\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Olaparib": {
-      "lastCheckedAt": "2026-12-01T18:32:09.068Z",
+      "lastCheckedAt": "2026-12-04T02:49:04.850Z",
       "events": [
         {
           "headline": "[PDF] State-UTs Drugs Controller Olaparib Withdrawal.pdf - CDSCO",
@@ -4231,7 +4231,7 @@
       "lastError": "Firecrawl 401 for \"Olaparib\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Enzalutamide": {
-      "lastCheckedAt": "2026-12-01T18:32:10.636Z",
+      "lastCheckedAt": "2026-12-04T02:49:06.400Z",
       "events": [
         {
           "headline": "Xtandi versus Indian patent laws: A persepective - PMC - NIH",
@@ -4525,7 +4525,7 @@
       "lastError": "Firecrawl 401 for \"Enzalutamide\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Cabozantinib": {
-      "lastCheckedAt": "2026-12-01T18:32:12.200Z",
+      "lastCheckedAt": "2026-12-04T02:49:07.950Z",
       "events": [
         {
           "headline": "Beta Drugs Ltd. bags yet another DCGI approval for its new drug; KABONIB ...",
@@ -4963,7 +4963,7 @@
       "lastError": "Firecrawl 401 for \"Cabozantinib\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Vilanterol/Fluticasone": {
-      "lastCheckedAt": "2026-12-01T18:32:13.764Z",
+      "lastCheckedAt": "2026-12-04T02:49:09.502Z",
       "events": [
         {
           "headline": "Vilfuro-G (vilanterol/fluticasone furoate/glycopyrronium ...",
@@ -4977,7 +4977,7 @@
       "lastError": "Firecrawl 401 for \"Vilanterol/Fluticasone\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Umeclidinium/Vilanterol": {
-      "lastCheckedAt": "2026-12-01T18:32:15.330Z",
+      "lastCheckedAt": "2026-12-04T02:49:11.054Z",
       "events": [
         {
           "headline": "[PDF] Trelegy Ellipta - GSK India",
@@ -5103,7 +5103,7 @@
       "lastError": "Firecrawl 401 for \"Umeclidinium/Vilanterol\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Vortioxetine": {
-      "lastCheckedAt": "2026-12-01T18:32:16.897Z",
+      "lastCheckedAt": "2026-12-04T02:49:12.604Z",
       "events": [
         {
           "headline": "Sun Pharma to introduce its version of Vortioxetine in India",
@@ -5533,7 +5533,7 @@
       "lastError": "Firecrawl 401 for \"Vortioxetine\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Brivaracetam": {
-      "lastCheckedAt": "2026-12-01T18:32:18.465Z",
+      "lastCheckedAt": "2026-12-04T02:49:14.157Z",
       "events": [
         {
           "headline": "ALKEM launches Brivaracetam in India under the brand name ...",
@@ -5723,7 +5723,7 @@
       "lastError": "Firecrawl 401 for \"Brivaracetam\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Fingolimod": {
-      "lastCheckedAt": "2026-12-01T18:32:20.030Z",
+      "lastCheckedAt": "2026-12-04T02:49:15.707Z",
       "events": [
         {
           "headline": "Alembic Secures USFDA Approval for Fingolimod capsules for MS",
@@ -6505,7 +6505,7 @@
       "lastError": "Firecrawl 401 for \"Fingolimod\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Bedaquiline": {
-      "lastCheckedAt": "2026-12-01T18:32:21.595Z",
+      "lastCheckedAt": "2026-12-04T02:49:17.256Z",
       "events": [
         {
           "headline": "India Declines Patent Extension Application of Bedaquiline - PMC",
@@ -6663,7 +6663,7 @@
       "lastError": "Firecrawl 401 for \"Bedaquiline\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Delamanid": {
-      "lastCheckedAt": "2026-12-01T18:32:23.159Z",
+      "lastCheckedAt": "2026-12-04T02:49:18.808Z",
       "events": [
         {
           "headline": "India Restricts Off-Patent TB Drugs to Government Supply 'Only'",
@@ -6861,7 +6861,7 @@
       "lastError": "Firecrawl 401 for \"Delamanid\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Tofacitinib": {
-      "lastCheckedAt": "2026-12-01T18:32:24.725Z",
+      "lastCheckedAt": "2026-12-04T02:49:20.359Z",
       "events": [
         {
           "headline": "India denies patent on Pfizer's Xeljanz",
@@ -7315,7 +7315,7 @@
       "lastError": "Firecrawl 401 for \"Tofacitinib\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Baricitinib": {
-      "lastCheckedAt": "2026-12-01T18:32:26.289Z",
+      "lastCheckedAt": "2026-12-04T02:49:21.909Z",
       "events": [
         {
           "headline": "Lilly accelerating baricitinib's availability in India following receipt of ...",
@@ -7753,7 +7753,7 @@
       "lastError": "Firecrawl 401 for \"Baricitinib\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Apremilast": {
-      "lastCheckedAt": "2026-12-01T18:32:27.855Z",
+      "lastCheckedAt": "2026-12-04T02:49:23.459Z",
       "events": [
         {
           "headline": "otezla 30mg tablet 60 (generic apremilast from india)",
@@ -7983,7 +7983,7 @@
       "lastError": "Firecrawl 401 for \"Apremilast\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Vonoprazan": {
-      "lastCheckedAt": "2026-12-01T18:32:29.420Z",
+      "lastCheckedAt": "2026-12-04T02:49:25.011Z",
       "events": [
         {
           "headline": "Torrent Pharmaceuticals Enters into Non-Exclusive Patent ...",
@@ -8277,7 +8277,7 @@
       "lastError": "Firecrawl 401 for \"Vonoprazan\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Vedolizumab": {
-      "lastCheckedAt": "2026-12-01T18:32:30.984Z",
+      "lastCheckedAt": "2026-12-04T02:49:26.562Z",
       "events": [
         {
           "headline": "Takeda & Halozyme Partner on Drug-Delivery Technology for ...",
@@ -8499,7 +8499,7 @@
       "lastError": "Firecrawl 401 for \"Vedolizumab\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Denosumab": {
-      "lastCheckedAt": "2026-12-01T18:32:32.549Z",
+      "lastCheckedAt": "2026-12-04T02:49:28.114Z",
       "events": [
         {
           "headline": "Zydus Launches Biosimilar Denosumab in India - Pearce IP",
@@ -8689,7 +8689,7 @@
       "lastError": "Firecrawl 401 for \"Denosumab\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Tolvaptan": {
-      "lastCheckedAt": "2026-12-01T18:32:34.112Z",
+      "lastCheckedAt": "2026-12-04T02:49:29.665Z",
       "events": [
         {
           "headline": "FDA Approves Lupin's Generic Tolvaptan Tablets",
@@ -9247,7 +9247,7 @@
       "lastError": "Firecrawl 401 for \"Tolvaptan\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Eltrombopag": {
-      "lastCheckedAt": "2026-12-01T18:32:35.678Z",
+      "lastCheckedAt": "2026-12-04T02:49:31.215Z",
       "events": [
         {
           "headline": "Eltrombopag Synthetic Routes - MedKoo Biosciences",
@@ -9453,7 +9453,7 @@
       "lastError": "Firecrawl 401 for \"Eltrombopag\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Brimonidine/Brinzolamide": {
-      "lastCheckedAt": "2026-12-01T18:32:37.241Z",
+      "lastCheckedAt": "2026-12-04T02:49:32.765Z",
       "events": [
         {
           "headline": "We are excited to announce the launching of preservative ...",
@@ -9475,7 +9475,7 @@
       "lastError": "Firecrawl 401 for \"Brimonidine/Brinzolamide\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Tafluprost": {
-      "lastCheckedAt": "2026-12-01T18:32:38.806Z",
+      "lastCheckedAt": "2026-12-04T02:49:34.316Z",
       "events": [
         {
           "headline": "Efficacy of preserved Tafluprost 0.0015% in lowering ... - PMC",
@@ -9713,7 +9713,7 @@
       "lastError": "Firecrawl 401 for \"Tafluprost\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Tapentadol": {
-      "lastCheckedAt": "2026-12-01T18:32:40.370Z",
+      "lastCheckedAt": "2026-12-04T02:49:35.865Z",
       "events": [
         {
           "headline": "Indian pharma fuels Africa's 'zombie drug' and opioid crisis",
@@ -10335,7 +10335,7 @@
       "lastError": "Firecrawl 401 for \"Tapentadol\": {\"success\":false,\"error\":\"Unauthorized: Invalid token\"}"
     },
     "Elagolix": {
-      "lastCheckedAt": "2026-12-01T18:32:41.942Z",
+      "lastCheckedAt": "2026-12-04T02:49:37.416Z",
       "events": [
         {
           "headline": "Single‐Dose Bioequivalence Study of Elagolix Tablets 200 ...",
