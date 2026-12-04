@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:56:33.200Z",
+  "generatedAt": "2026-12-04T01:23:25.681Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -1190,7 +1190,7 @@
       "price": "Rs 780 / vial",
       "sourceUrl": "https://www.mankindpharma.com/products/softra-launch/",
       "buyer": "Mankind Pharma",
-      "lastEnrichmentAttempt": "2026-10-02T06:05:56.917Z"
+      "lastEnrichmentAttempt": "2026-12-04T01:23:14.686Z"
     },
     {
       "brand": "ILUMYA® (tildrakizumab-asmn)",
@@ -6486,7 +6486,7 @@
       "price": "₹69 / strip of 10 tablets",
       "sourceUrl": "https://www.wockhardt.com/press-release/biologics-portfolio-launch",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-02T06:05:50.621Z"
+      "lastEnrichmentAttempt": "2026-12-04T01:23:13.278Z"
     },
     {
       "brand": "Wockhardt Pharma's New Anti-Diabetic Drug",
@@ -9286,7 +9286,7 @@
       "price": "₹19.5 / strip of 10 tablets",
       "sourceUrl": "https://www.expresspharma.in/corona-acquires-obimet-thyrocab-brands-from-abbott-india",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-02T06:06:07.033Z"
+      "lastEnrichmentAttempt": "2026-12-04T01:23:15.909Z"
     },
     {
       "brand": "Adcock Ingram Holdings Proprietary Limited",
@@ -9318,7 +9318,7 @@
       "price": "₹136 / strip of 10 tablets",
       "sourceUrl": "https://glenmark.b-cdn.net/gpl_pdfs/media/Glenmark-Pharmaceuticals-expands-its-oncology-franchise-in-India-with-the-launch-of-Helsinn.pdf",
       "buyer": "Glenmark",
-      "lastEnrichmentAttempt": "2026-10-02T06:06:22.448Z"
+      "lastEnrichmentAttempt": "2026-12-04T01:23:18.348Z"
     },
     {
       "brand": "Wockhardt's New Injectable Drug",
@@ -9334,7 +9334,7 @@
       "price": "Rs 1,200 / injection",
       "sourceUrl": "https://www.wockhardt.com/press-release/new-injectable-drug-launch",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-02T06:06:26.727Z"
+      "lastEnrichmentAttempt": "2026-12-04T01:23:19.572Z"
     },
     {
       "brand": "Wockhardt's Acquisition of ABC Pharma",
@@ -9350,7 +9350,7 @@
       "price": "—",
       "sourceUrl": "https://www.wockhardt.com/press-release/acquisition-of-abc-pharma",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-02T06:06:33.170Z"
+      "lastEnrichmentAttempt": "2026-12-04T01:23:20.795Z"
     },
     {
       "brand": "Wockhardt's In-licensing Agreement with XYZ Corp",
@@ -9366,7 +9366,7 @@
       "price": "—",
       "sourceUrl": "https://www.wockhardt.com/press-release/in-licensing-agreement-xyz-corp",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-02T06:06:40.033Z"
+      "lastEnrichmentAttempt": "2026-12-04T01:23:23.238Z"
     },
     {
       "brand": "LIRAA",
@@ -13606,7 +13606,7 @@
       "price": "null",
       "sourceUrl": "https://www.expresspharma.in/corona-acquires-obimet-thyrocab-brands-from-abbott-india/",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-02T06:06:18.678Z"
+      "lastEnrichmentAttempt": "2026-12-04T01:23:17.128Z"
     },
     {
       "brand": "XYZ Drug",
@@ -13638,7 +13638,7 @@
       "price": null,
       "sourceUrl": "https://www.wockhardt.com/press-release/alpha-biologics-acquisition",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-02T06:06:48.217Z"
+      "lastEnrichmentAttempt": "2026-12-04T01:23:24.458Z"
     },
     {
       "brand": "XYZ Pharma’s New Anti-Cancer Drug",
@@ -17446,7 +17446,7 @@
       "price": null,
       "sourceUrl": "https://www.wockhardt.com/press-release/acquisition-of-abc-pharma#content",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-02T06:06:33.170Z"
+      "lastEnrichmentAttempt": "2026-12-04T01:23:22.017Z"
     },
     {
       "brand": "Drug A",
