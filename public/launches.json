@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:23:25.681Z",
+  "generatedAt": "2026-12-05T08:18:11.487Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -2678,7 +2678,7 @@
       "price": "₹21.3 / bottle of 30 ml syrup",
       "sourceUrl": "https://sunpharma.com/wp-content/uploads/2021/08/Sun-Pharma-and-Cassiopea-announce-the-expiry-of-the-HSR-Act-process-and-the-successful-consummation-of-their-Winlevi%C2%AE.pdf",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-03T05:41:11.356Z"
+      "lastEnrichmentAttempt": "2026-12-05T08:18:04.169Z"
     },
     {
       "brand": "Myoril",
@@ -4166,7 +4166,7 @@
       "price": "—",
       "sourceUrl": "https://www.sunpharma.com/",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-03T05:41:14.934Z"
+      "lastEnrichmentAttempt": "2026-12-05T08:18:05.389Z"
     },
     {
       "brand": "Alkem's New NCE",
@@ -13670,7 +13670,7 @@
       "price": null,
       "sourceUrl": "https://www.abcbio.com/press-release/acquisition-def-pharma",
       "buyer": "Torrent Pharma",
-      "lastEnrichmentAttempt": "2026-10-03T05:41:28.964Z"
+      "lastEnrichmentAttempt": "2026-12-05T08:18:06.609Z"
     },
     {
       "brand": "Adcock Ingram Holdings Limited",
@@ -13718,7 +13718,7 @@
       "price": "₹57.8 / strip of 10 tablets",
       "sourceUrl": "https://pharma.com/press-release/acme-acquisition",
       "buyer": "Zydus Lifesciences",
-      "lastEnrichmentAttempt": "2026-10-03T05:41:33.741Z"
+      "lastEnrichmentAttempt": "2026-12-05T08:18:07.828Z"
     },
     {
       "brand": "GenericDrugY",
@@ -13734,7 +13734,7 @@
       "price": "Rs 200 / strip",
       "sourceUrl": "https://pharma.com/press-release/genericdrugY-launch",
       "buyer": "Zydus Lifesciences",
-      "lastEnrichmentAttempt": "2026-10-03T05:42:12.930Z"
+      "lastEnrichmentAttempt": "2026-12-05T08:18:09.049Z"
     },
     {
       "brand": "Coronary Imaging Software powered by AI",
@@ -13750,7 +13750,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/Abbotts-New-Coronary-Imaging-Software-Powered-by-Artificial-Intelligence-Launched-in-India.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-03T05:42:46.477Z"
+      "lastEnrichmentAttempt": "2026-12-05T08:18:10.268Z"
     },
     {
       "brand": "Acquisition of XYZ Pharma",
@@ -17494,7 +17494,7 @@
       "price": "—",
       "sourceUrl": "https://sunpharma.com/wp-content/uploads/2026/10/Global-Template_EADV-2026-PRESS-RELEASEPDF-Final.pdf",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-03T05:38:24.274Z"
+      "lastEnrichmentAttempt": "2026-12-05T08:17:59.291Z"
     },
     {
       "brand": "Alkem's New Drug",
@@ -17542,7 +17542,7 @@
       "price": null,
       "sourceUrl": "https://www.abcpharma.com/press-release/acquisition-xyz",
       "buyer": "Zydus Lifesciences",
-      "lastEnrichmentAttempt": "2026-10-03T05:40:05.841Z"
+      "lastEnrichmentAttempt": "2026-12-05T08:18:00.510Z"
     },
     {
       "brand": "LMN Pharma In-licenses DrugB",
@@ -17574,7 +17574,7 @@
       "price": null,
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/Adquey-(Difamilast)_NDA%20Approval_PressRelease_13-Feb-26.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-03T05:40:52.937Z"
+      "lastEnrichmentAttempt": "2026-12-05T08:18:01.729Z"
     },
     {
       "brand": "Wockhardt's New Oral Anti-Diabetes Drug",
@@ -17606,7 +17606,7 @@
       "price": "null",
       "sourceUrl": "https://www.wockhardt.com/pr/2023/acquisition-of-acme-pharmaceuticals",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-03T05:41:09.849Z"
+      "lastEnrichmentAttempt": "2026-12-05T08:18:02.950Z"
     },
     {
       "brand": "In-License of Zoleader for respiratory conditions",
