@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:18:11.487Z",
+  "generatedAt": "2026-12-06T08:01:36.995Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -4182,7 +4182,7 @@
       "price": "Rs 2,500 / strip",
       "sourceUrl": "https://www.alkemlabs.com/press-release/2023-08-15/alkem-launch-new-nce",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-03T05:43:17.108Z"
+      "lastEnrichmentAttempt": "2026-12-06T08:01:27.962Z"
     },
     {
       "brand": "Acquisition of Generic Brands",
@@ -4198,7 +4198,7 @@
       "price": "Rs 1,200 / bottle",
       "sourceUrl": "https://www.alkemlabs.com/press-release/2023-07-30/acquisition-generic-brands",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-04T06:17:22.881Z"
+      "lastEnrichmentAttempt": "2026-12-06T08:01:35.717Z"
     },
     {
       "brand": "Licensing Agreement for Drug XYZ",
@@ -6518,7 +6518,7 @@
       "price": "—",
       "sourceUrl": "https://sunpharma.com/blog/sun-pharma-launches-its-semaglutide-injection-under-the-brand-names-noveltreat-and-sematrinity-in-india/",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-03T05:43:01.580Z"
+      "lastEnrichmentAttempt": "2026-12-06T08:01:25.403Z"
     },
     {
       "brand": "UNLOXCYT™ (Cosibelimab)",
@@ -6534,7 +6534,7 @@
       "price": "—",
       "sourceUrl": "https://sunpharma.com/blog/sun-pharma-announces-the-availability-of-unloxcyt-cosibelimab-ipdl-for-advanced-cutaneous-squamous-cell-carcinoma-acscc/",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-03T05:43:10.044Z"
+      "lastEnrichmentAttempt": "2026-12-06T08:01:26.682Z"
     },
     {
       "brand": "New Antibiotic Combination",
@@ -6550,7 +6550,7 @@
       "price": "—",
       "sourceUrl": "https://m.economictimes.com/industry/healthcare/biotech/healthcare/alkem-labs-to-grow-chronic-therapies-to-drive-future-growth-md/amp_articleshow/100775508.cms",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-04T06:17:11.074Z"
+      "lastEnrichmentAttempt": "2026-12-06T08:01:34.433Z"
     },
     {
       "brand": "Ranluspec™ (ranibizumab)",
@@ -13766,7 +13766,7 @@
       "price": null,
       "sourceUrl": "https://www.wockhardt.com/press-release/acquisition-of-xyz-pharma",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-03T05:42:54.088Z"
+      "lastEnrichmentAttempt": "2026-12-06T08:01:24.122Z"
     },
     {
       "brand": "Corona Remedies Ltd.",
@@ -17654,7 +17654,7 @@
       "price": "—",
       "sourceUrl": "https://www.alkemlabs.com/press-release/nce-launch-2023",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-04T06:14:14.308Z"
+      "lastEnrichmentAttempt": "2026-12-06T08:01:29.241Z"
     },
     {
       "brand": "Acquisition of XYZ Pharma",
@@ -17670,7 +17670,7 @@
       "price": "—",
       "sourceUrl": "https://www.alkemlabs.com/press-release/acquisition-xyz-pharma",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-04T06:14:14.308Z"
+      "lastEnrichmentAttempt": "2026-12-06T08:01:30.520Z"
     },
     {
       "brand": "Generic Drug A",
@@ -17750,7 +17750,7 @@
       "price": null,
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrtoSEsLannetPR31082026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-04T06:16:51.204Z"
+      "lastEnrichmentAttempt": "2026-12-06T08:01:31.863Z"
     },
     {
       "brand": "Wockhardt's New Diabetes Drug",
@@ -17782,7 +17782,7 @@
       "price": "null",
       "sourceUrl": "https://www.wockhardt.com/press-releases/acquisition-medgenome",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-04T06:17:09.568Z"
+      "lastEnrichmentAttempt": "2026-12-06T08:01:33.146Z"
     },
     {
       "brand": "Wokadine",
