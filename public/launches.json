@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:53:44.373Z",
+  "generatedAt": "2026-12-10T14:47:04.914Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -6678,7 +6678,7 @@
       "price": "null",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/2LtrToSEsAurobindoPRUSFDA17042026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-06T06:50:06.764Z"
+      "lastEnrichmentAttempt": "2026-12-10T14:46:52.375Z"
     },
     {
       "brand": "Glycerol Phenylbutyrate",
@@ -6694,7 +6694,7 @@
       "price": "₹84.53 / bottle of 250 ml liquid",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsAurobindoPRUSFDA17042026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-06T06:50:12.941Z"
+      "lastEnrichmentAttempt": "2026-12-10T14:46:53.626Z"
     },
     {
       "brand": "Dapagliflozin and Metformin Hydrochloride",
@@ -6710,7 +6710,7 @@
       "price": "₹95.4 / strip of 10 tablet er",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsAurobindoUSFDAmetformin07042026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-06T06:50:18.763Z"
+      "lastEnrichmentAttempt": "2026-12-10T14:46:54.890Z"
     },
     {
       "brand": "Pomalidomide Capsules",
@@ -6726,7 +6726,7 @@
       "price": "₹3840 / bottle of 21 capsules",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/PressReleaseEugia04032026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-06T06:50:28.261Z"
+      "lastEnrichmentAttempt": "2026-12-10T14:46:56.143Z"
     },
     {
       "brand": "Everolimus Tablets",
@@ -6742,7 +6742,7 @@
       "price": "₹666.78 / strip of 10 tablets",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtsToSEsPREugiaUSFDA26022026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-06T06:50:38.712Z"
+      "lastEnrichmentAttempt": "2026-12-10T14:46:59.903Z"
     },
     {
       "brand": "ADQUEY™ (difamilast 1%) Ointment",
@@ -9638,7 +9638,7 @@
       "price": "₹45.7 / strip of 15 tablets",
       "sourceUrl": "https://www.biospectrumindia.com/news/16/26400/corona-remedies-acquires-7-brands-in-cardiology-womens-healthcare-from-bayer.html",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-06T06:50:44.605Z"
+      "lastEnrichmentAttempt": "2026-12-10T14:47:01.154Z"
     },
     {
       "brand": "Adcock Ingram",
@@ -9654,7 +9654,7 @@
       "price": null,
       "sourceUrl": "https://www.natcopharma.co.in/insights/news-and-announcements#Adcock_Ingram_Acquisition",
       "buyer": "Natco Pharma",
-      "lastEnrichmentAttempt": "2026-10-06T06:51:05.676Z"
+      "lastEnrichmentAttempt": "2026-12-10T14:47:02.409Z"
     },
     {
       "brand": "Wockhardt's New Drug Launch",
@@ -18246,7 +18246,7 @@
       "price": "—",
       "sourceUrl": "https://www.drreddys.com/announcements/brand-acquisition",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-06T06:50:28.261Z"
+      "lastEnrichmentAttempt": "2026-12-10T14:46:57.395Z"
     },
     {
       "brand": "Sun Pharma's In-licensed Product",
@@ -18262,7 +18262,7 @@
       "price": "—",
       "sourceUrl": "https://www.sunpharma.com/announcements/in-licensing-deal",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-06T06:50:28.261Z"
+      "lastEnrichmentAttempt": "2026-12-10T14:46:58.648Z"
     },
     {
       "brand": "Nimotuzumab",
@@ -18294,7 +18294,7 @@
       "price": "—",
       "sourceUrl": "https://www.alkemlabs.com/press-release-alkem-roxane-acquisition",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-07T06:21:36.815Z"
+      "lastEnrichmentAttempt": "2026-12-10T14:47:03.661Z"
     },
     {
       "brand": "Cilostazol",
