@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:38:12.842Z",
+  "generatedAt": "2026-12-12T15:01:17.820Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -1238,7 +1238,7 @@
       "price": "₹1347 / bottle of 40 capsules",
       "sourceUrl": "https://sunpharma.com/wp-content/uploads/2021/11/Press-Release-Sun-Pharma-gearing-up-to-introduce-molnupiravir-under-the-brand-name-Molxvir%C2%AE-in-India.pdf",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-08T06:36:29.642Z"
+      "lastEnrichmentAttempt": "2026-12-12T15:01:15.267Z"
     },
     {
       "brand": "Tiohromium Bromide",
@@ -2710,7 +2710,7 @@
       "price": "₹836 / box of 60 (50 mcg / 250 mcg)",
       "sourceUrl": "https://glenmark.b-cdn.net/gpl_pdfs/media/Glenmark-secures-marketing-authorization-in-Germany_0.pdf",
       "buyer": "Glenmark",
-      "lastEnrichmentAttempt": "2026-10-07T06:23:40.496Z"
+      "lastEnrichmentAttempt": "2026-12-12T15:01:06.320Z"
     },
     {
       "brand": "ILUMYA",
@@ -2726,7 +2726,7 @@
       "price": null,
       "sourceUrl": "https://www.sunpharma.com/press-release/2026-03-16-us-fda-acceptance-sbla-ilumya",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-07T06:23:48.511Z"
+      "lastEnrichmentAttempt": "2026-12-12T15:01:07.596Z"
     },
     {
       "brand": "Molxvir",
@@ -2742,7 +2742,7 @@
       "price": "—",
       "sourceUrl": "http://www.sunpharma.com/press-release/mumbai-november-11-2021-sun-pharmaceutical-industries-limited-reuters-sun-bo-bloomberg-sunp-in-nse-sunpharma-bse-524715-sun-pharma-includes-its-subsidiaries-andor-associate-companies-today-said-that-it-is-gearing-up-to-introduce-merck-sharpe-dohme-msd-and-ridgebacks-molnupiravir-under-the-brand-name-molxvir-in-india.",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-08T06:36:35.154Z"
+      "lastEnrichmentAttempt": "2026-12-12T15:01:16.543Z"
     },
     {
       "brand": "Obimet & Thyrocab",
@@ -6758,7 +6758,7 @@
       "price": "₹75.2 / strip of 10 tablets",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/Adquey-(Difamilast)_NDA%20Approval_PressRelease_13-Feb-26.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-07T06:23:35.081Z"
+      "lastEnrichmentAttempt": "2026-12-12T15:01:05.047Z"
     },
     {
       "brand": "Wockhardt",
@@ -18486,7 +18486,7 @@
       "price": "₹40.1 / strip of 10 tablet er",
       "sourceUrl": "https://www.mankindpharma.com/abc-acquisition",
       "buyer": "Mankind Pharma",
-      "lastEnrichmentAttempt": "2026-10-08T06:32:16.041Z"
+      "lastEnrichmentAttempt": "2026-12-12T15:01:08.889Z"
     },
     {
       "brand": "PQR In-License",
@@ -18518,7 +18518,7 @@
       "price": null,
       "sourceUrl": "https://www.alkemlabs.com/press-release/acquisition-company-b",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-08T06:33:10.734Z"
+      "lastEnrichmentAttempt": "2026-12-12T15:01:10.163Z"
     },
     {
       "brand": "New Generic D",
@@ -18566,7 +18566,7 @@
       "price": "Rs 500 / tablet",
       "sourceUrl": "https://www.wockhardt.com/press-release/new-drug-launch",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-08T06:36:28.136Z"
+      "lastEnrichmentAttempt": "2026-12-12T15:01:11.441Z"
     },
     {
       "brand": "Brand Acquired",
@@ -18582,7 +18582,7 @@
       "price": "null",
       "sourceUrl": "https://www.wockhardt.com/press-release/brand-acquisition",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-08T06:36:28.136Z"
+      "lastEnrichmentAttempt": "2026-12-12T15:01:12.715Z"
     },
     {
       "brand": "Co-marketing Agreement",
@@ -18598,7 +18598,7 @@
       "price": "—",
       "sourceUrl": "https://www.wockhardt.com/press-release/co-marketing-agreement",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-08T06:36:28.136Z"
+      "lastEnrichmentAttempt": "2026-12-12T15:01:13.992Z"
     },
     {
       "brand": "Linalk",
