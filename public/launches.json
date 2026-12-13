@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:01:17.820Z",
+  "generatedAt": "2026-12-13T13:46:17.640Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -566,7 +566,7 @@
       "price": "₹41 / bottle of 10 ml dilution",
       "sourceUrl": "https://sunpharma.com/wp-content/uploads/2026/04/PR-Sun-Organon-announcement-Apr-26.pdf",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-08T06:36:47.640Z"
+      "lastEnrichmentAttempt": "2026-12-13T13:46:06.358Z"
     },
     {
       "brand": "Obimet",
@@ -1254,7 +1254,7 @@
       "price": "—",
       "sourceUrl": "https://glenmark.b-cdn.net/gpl_pdfs/media/Glenmark-enters-into-an-exclusive-licensing.pdf",
       "buyer": "Glenmark",
-      "lastEnrichmentAttempt": "2026-10-08T06:36:44.363Z"
+      "lastEnrichmentAttempt": "2026-12-13T13:46:05.106Z"
     },
     {
       "brand": "Obimet",
@@ -1270,7 +1270,7 @@
       "price": "₹21.7 / strip of 10 tablets",
       "sourceUrl": "https://www.thehindubusinessline.com/companies/corona-remedies-acquires-2-brands-from-abbott-india/article62303595.ece",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-08T06:37:17.105Z"
+      "lastEnrichmentAttempt": "2026-12-13T13:46:13.878Z"
     },
     {
       "brand": "Thyrocab",
@@ -4422,7 +4422,7 @@
       "price": null,
       "sourceUrl": "https://www.sunpharma.com/press-release-2026-04-27",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-08T06:36:51.026Z"
+      "lastEnrichmentAttempt": "2026-12-13T13:46:07.612Z"
     },
     {
       "brand": "Eribulin Mesylate",
@@ -9718,7 +9718,7 @@
       "price": null,
       "sourceUrl": "https://sunpharma.com/press-release-linalk-launch-2023-09-01",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-08T06:36:58.024Z"
+      "lastEnrichmentAttempt": "2026-12-13T13:46:08.864Z"
     },
     {
       "brand": "SuperBiosim",
@@ -9750,7 +9750,7 @@
       "price": "₹6 / strip of 10 effervescent tablet",
       "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cci-approves-corona-remedies-glaxosmithkline-deal/articleshow/57523962.cms?from=mdr",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-08T06:37:28.654Z"
+      "lastEnrichmentAttempt": "2026-12-13T13:46:15.131Z"
     },
     {
       "brand": "PCV-14",
@@ -13974,7 +13974,7 @@
       "price": "—",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsLnnettPR22062026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-08T06:37:05.535Z"
+      "lastEnrichmentAttempt": "2026-12-13T13:46:11.370Z"
     },
     {
       "brand": "Mycobacterial Vaccine",
@@ -14006,7 +14006,7 @@
       "price": "₹24.85 / tube of 15 gm",
       "sourceUrl": "https://www.wockhardt.com/press-releases/brand-acquisition",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-08T06:37:10.879Z"
+      "lastEnrichmentAttempt": "2026-12-13T13:46:12.624Z"
     },
     {
       "brand": "Sovateltide (Tyvalzi™)",
@@ -18614,7 +18614,7 @@
       "price": "Rs 1,500 / bottle",
       "sourceUrl": "https://sunpharma.com/press-release-linalk-launch-2023-09-01",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-08T06:36:58.024Z"
+      "lastEnrichmentAttempt": "2026-12-13T13:46:10.117Z"
     },
     {
       "brand": "Alkem's Generic Drug X",
@@ -18646,7 +18646,7 @@
       "price": null,
       "sourceUrl": "https://www.alkemlabs.com/press-release/acquisition-company-y",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-09T06:34:49.620Z"
+      "lastEnrichmentAttempt": "2026-12-13T13:46:16.385Z"
     },
     {
       "brand": "New Drug XYZ",
