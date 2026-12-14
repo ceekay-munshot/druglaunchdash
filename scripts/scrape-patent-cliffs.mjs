@@ -58,7 +58,7 @@ const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
 
 // Build the India-relevance search query for a molecule. We bias the LLM-
 // powered search engine toward Indian patent / generic-launch / CL / NPPA
-// coverage by stacking query terms; Firecrawl's /v1/search uses Google as
+// coverage by stacking query terms; Firecrawl's /v2/search uses Google as
 // the underlying engine and ranks accordingly.
 function buildSearchQuery(molecule) {
   return `"${molecule}" India (patent OR generic OR launch OR "compulsory licence" OR NPPA OR Cipla OR Sun OR Mankind OR Torrent OR DCGI)`;
@@ -153,7 +153,7 @@ async function scrapeMolecule(molecule) {
     limit: 8,
   };
 
-  const res = await fetch('https://api.firecrawl.dev/v1/search', {
+  const res = await fetch('https://api.firecrawl.dev/v2/search', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -167,11 +167,14 @@ async function scrapeMolecule(molecule) {
     throw new Error(`Firecrawl ${res.status} for "${molecule}": ${text.slice(0, 200)}`);
   }
   const json = await res.json();
+  // v2 returns { data: { web: [...] } }; the array forms are kept as fallbacks.
   const results = Array.isArray(json?.data)
     ? json.data
-    : Array.isArray(json?.results)
-      ? json.results
-      : [];
+    : Array.isArray(json?.data?.web)
+      ? json.data.web
+      : Array.isArray(json?.results)
+        ? json.results
+        : [];
 
   const events = [];
   const relatedSet = new Set();

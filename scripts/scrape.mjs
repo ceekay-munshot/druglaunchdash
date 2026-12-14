@@ -3,7 +3,7 @@
  * scripts/scrape.mjs
  *
  * Daily scraper. For each tracked company's press-release URL, calls
- * Firecrawl's /v1/scrape endpoint with JSON-extraction mode + our row schema,
+ * Firecrawl's /v2/scrape endpoint with JSON-extraction mode + our row schema,
  * deduplicates against existing public/launches.json, writes fresh output.
  *
  * Runs in GitHub Actions (see .github/workflows/scrape-launches.yml) OR
@@ -215,16 +215,17 @@ async function lookupPriceOn1mg(brand) {
   const url = `https://www.1mg.com/search/all?name=${encodeURIComponent(search)}`;
   const body = {
     url,
-    formats: ['json'],
-    jsonOptions: {
+    formats: [{
+      type: 'json',
       schema: PRICE_LOOKUP_SCHEMA,
       prompt: PRICE_LOOKUP_PROMPT_TEMPLATE.replace(/<<BRAND>>/g, search),
-    },
+    }],
     onlyMainContent: true,
     waitFor: 2500,
+    maxAge: 0,
   };
 
-  const res = await fetch('https://api.firecrawl.dev/v1/scrape', {
+  const res = await fetch('https://api.firecrawl.dev/v2/scrape', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -351,20 +352,21 @@ async function loadExisting() {
   }
 }
 
-// Firecrawl /v1/scrape with JSON extraction mode
+// Firecrawl /v2/scrape with JSON extraction mode
 async function scrapeOne({ company, url }) {
   const body = {
     url,
-    formats: ['json'],
-    jsonOptions: {
+    formats: [{
+      type: 'json',
       schema: extractionSchema,
       prompt: extractionPrompt,
-    },
+    }],
     onlyMainContent: true,
     waitFor: 2500,
+    maxAge: 0,
   };
 
-  const res = await fetch('https://api.firecrawl.dev/v1/scrape', {
+  const res = await fetch('https://api.firecrawl.dev/v2/scrape', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -431,15 +433,16 @@ function shouldRetryStub(row, now = Date.now()) {
 async function scrapeDetailPage(url) {
   const body = {
     url,
-    formats: ['json'],
-    jsonOptions: {
+    formats: [{
+      type: 'json',
       schema: extractionSchema,
       prompt: extractionPrompt,
-    },
+    }],
     onlyMainContent: true,
     waitFor: 2500,
+    maxAge: 0,
   };
-  const res = await fetch('https://api.firecrawl.dev/v1/scrape', {
+  const res = await fetch('https://api.firecrawl.dev/v2/scrape', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
