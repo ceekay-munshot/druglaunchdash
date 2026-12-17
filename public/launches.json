@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:53:58.168Z",
+  "generatedAt": "2026-12-17T06:26:31.033Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -4470,7 +4470,7 @@
       "price": "null",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsPressReleaseTheranym03062026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-10T06:19:43.491Z"
+      "lastEnrichmentAttempt": "2026-12-17T06:26:22.302Z"
     },
     {
       "brand": "Wockhardt's New Drug",
@@ -6886,7 +6886,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.com/",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-10T06:19:33.588Z"
+      "lastEnrichmentAttempt": "2026-12-17T06:26:18.560Z"
     },
     {
       "brand": "TheraNym",
@@ -14150,7 +14150,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.com/content/2023-09-01/heartmate-launch.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-10T06:19:39.846Z"
+      "lastEnrichmentAttempt": "2026-12-17T06:26:21.055Z"
     },
     {
       "brand": "Kleanex",
@@ -19062,7 +19062,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.com/content/dam/corp/abbottglobal/en-us/hub-new/ADC_DUO_FSL3_Product_FDA-Approval.jpg",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-10T06:19:33.588Z"
+      "lastEnrichmentAttempt": "2026-12-17T06:26:19.807Z"
     },
     {
       "brand": "Zyprexa",
@@ -19094,7 +19094,7 @@
       "price": "—",
       "sourceUrl": "https://www.exampleurl.com/humapen-savvio-launch",
       "buyer": "Torrent Pharma",
-      "lastEnrichmentAttempt": "2026-10-11T06:18:42.987Z"
+      "lastEnrichmentAttempt": "2026-12-17T06:26:23.551Z"
     },
     {
       "brand": "Zyflamend Plus",
@@ -19110,7 +19110,7 @@
       "price": "—",
       "sourceUrl": "https://www.exampleurl.com/zyflamend-plus-in-licensing",
       "buyer": "Torrent Pharma",
-      "lastEnrichmentAttempt": "2026-10-11T06:18:42.987Z"
+      "lastEnrichmentAttempt": "2026-12-17T06:26:24.801Z"
     },
     {
       "brand": "MediVax",
@@ -19158,7 +19158,7 @@
       "price": null,
       "sourceUrl": "https://www.abcpahrma.com/press-release-456",
       "buyer": "Dr. Reddy's",
-      "lastEnrichmentAttempt": "2026-10-11T06:19:00.075Z"
+      "lastEnrichmentAttempt": "2026-12-17T06:26:26.048Z"
     },
     {
       "brand": "AcmeBreathe",
@@ -19190,7 +19190,7 @@
       "price": null,
       "sourceUrl": "https://www.glenmedpharma.com/pressreleases/glenmedxis-in-licensing",
       "buyer": "Zydus Lifesciences",
-      "lastEnrichmentAttempt": "2026-10-11T06:19:28.555Z"
+      "lastEnrichmentAttempt": "2026-12-17T06:26:27.295Z"
     },
     {
       "brand": "Zentrol",
@@ -19206,7 +19206,7 @@
       "price": "Rs 750 / pack",
       "sourceUrl": "https://www.pharmacorp.com/pressreleases/zentrol-acquisition",
       "buyer": "Zydus Lifesciences",
-      "lastEnrichmentAttempt": "2026-10-11T06:19:28.555Z"
+      "lastEnrichmentAttempt": "2026-12-17T06:26:28.540Z"
     },
     {
       "brand": "14 valent Pneumococcal Conjugate Vaccine (PCV-14)",
@@ -19222,7 +19222,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/abbott-launches-14-valent-pneumococcal-conjugate-vaccine-pcv-14-that-offers-broadest-protection-for-children-against-pneumococcal-bacterial-infections.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-11T06:19:45.683Z"
+      "lastEnrichmentAttempt": "2026-12-17T06:26:29.787Z"
     },
     {
       "brand": "AI-powered Coronary Imaging Software",
