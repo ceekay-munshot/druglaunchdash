@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:48:31.154Z",
+  "generatedAt": "2026-12-19T05:39:23.106Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -278,7 +278,7 @@
       "price": "₹39.7 / strip of 10 tablet md",
       "sourceUrl": "https://sunpharma.com/wp-content/uploads/2022/03/Press-Release-EVERON-Launch.pdf",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-12T06:26:24.795Z"
+      "lastEnrichmentAttempt": "2026-12-19T05:39:21.875Z"
     },
     {
       "brand": "Molxvir",
@@ -2758,7 +2758,7 @@
       "price": "₹21.7 / strip of 10 tablets",
       "sourceUrl": "https://www.thehindubusinessline.com/companies/corona-remedies-acquires-2-brands-from-abbott-india/article62303595.ece",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-12T06:26:13.908Z"
+      "lastEnrichmentAttempt": "2026-12-19T05:39:20.635Z"
     },
     {
       "brand": "Ryaltris",
@@ -14182,7 +14182,7 @@
       "price": "₹240 / strip of 15 tablets",
       "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cci-approves-corona-remedies-glaxosmithkline-deal/articleshow/57523962.cms?from=mdr",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-11T06:21:05.999Z"
+      "lastEnrichmentAttempt": "2026-12-19T05:39:10.765Z"
     },
     {
       "brand": "Adcock Ingram Holdings Stake",
@@ -14198,7 +14198,7 @@
       "price": null,
       "sourceUrl": "https://www.natcopharma.co.in/insights/news-and-announcements/adcock-ingram-acquisition",
       "buyer": "Natco Pharma",
-      "lastEnrichmentAttempt": "2026-10-11T06:21:13.834Z"
+      "lastEnrichmentAttempt": "2026-12-19T05:39:12.000Z"
     },
     {
       "brand": "XYZ Pharma's New Diabetes Drug",
@@ -14230,7 +14230,7 @@
       "price": "—",
       "sourceUrl": "https://www.abcp.com/press-release/acquisition-pqr-biotech",
       "buyer": "Zydus Lifesciences",
-      "lastEnrichmentAttempt": "2026-10-11T06:21:23.733Z"
+      "lastEnrichmentAttempt": "2026-12-19T05:39:13.235Z"
     },
     {
       "brand": "LMN Pharmaceuticals In-Licenses UVW Treatment",
@@ -14246,7 +14246,7 @@
       "price": "—",
       "sourceUrl": "https://www.lmnpharma.com/press-release/in-license-uvw-treatment",
       "buyer": "Zydus Lifesciences",
-      "lastEnrichmentAttempt": "2026-10-12T06:26:12.507Z"
+      "lastEnrichmentAttempt": "2026-12-19T05:39:19.401Z"
     },
     {
       "brand": "Wockhardt’s Bioconjugated Drug",
@@ -19366,7 +19366,7 @@
       "price": "—",
       "sourceUrl": "https://www.mankindpharma.com/DjE3AZmMyFx0IinHC-h84A5wcrkPjHWlnQn_McVmKJo=.html",
       "buyer": "Mankind Pharma",
-      "lastEnrichmentAttempt": "2026-10-12T06:22:56.579Z"
+      "lastEnrichmentAttempt": "2026-12-19T05:39:14.466Z"
     },
     {
       "brand": "XYZ Tablet",
@@ -19462,7 +19462,7 @@
       "price": "null",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/abbott-pioneers-new-liquid-dosing-device-lidocon-in-india.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-12T06:25:33.640Z"
+      "lastEnrichmentAttempt": "2026-12-19T05:39:15.700Z"
     },
     {
       "brand": "Wockhardt Biosimilar",
@@ -19494,7 +19494,7 @@
       "price": null,
       "sourceUrl": "https://www.wockhardt.com/press-release/acquisition-xyz-pharma",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-12T06:26:11.002Z"
+      "lastEnrichmentAttempt": "2026-12-19T05:39:16.930Z"
     },
     {
       "brand": "Licensing deal with ABC Corp",
@@ -19510,7 +19510,7 @@
       "price": null,
       "sourceUrl": "https://www.wockhardt.com/press-release/licensing-deal-abc-corp",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-12T06:26:11.002Z"
+      "lastEnrichmentAttempt": "2026-12-19T05:39:18.164Z"
     },
     {
       "brand": "Xyrem",
