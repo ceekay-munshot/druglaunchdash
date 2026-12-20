@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:39:23.106Z",
+  "generatedAt": "2026-12-20T05:32:01.202Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -6934,7 +6934,7 @@
       "price": "null",
       "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cci-approves-corona-remedies-glaxosmithkline-deal/articleshow/57523962.cms?from=mdr",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-12T06:26:32.157Z"
+      "lastEnrichmentAttempt": "2026-12-20T05:31:48.487Z"
     },
     {
       "brand": "Lannett Company LLC",
@@ -6950,7 +6950,7 @@
       "price": "—",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsLnnettPR22062026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-12T06:26:42.868Z"
+      "lastEnrichmentAttempt": "2026-12-20T05:31:49.760Z"
     },
     {
       "brand": "TheraNym",
@@ -6966,7 +6966,7 @@
       "price": "—",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsPressReleaseTheranym03062026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-12T06:27:01.005Z"
+      "lastEnrichmentAttempt": "2026-12-20T05:31:53.578Z"
     },
     {
       "brand": "Dextromethorphan Polistirex",
@@ -6982,7 +6982,7 @@
       "price": "null",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/2LtrToSEsAurobindoPRUSFDA17042026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-12T06:27:06.720Z"
+      "lastEnrichmentAttempt": "2026-12-20T05:31:54.847Z"
     },
     {
       "brand": "Glycerol Phenylbutyrate",
@@ -6998,7 +6998,7 @@
       "price": "₹84.53 / bottle of 250 ml liquid",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsAurobindoPRUSFDA17042026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-12T06:27:27.483Z"
+      "lastEnrichmentAttempt": "2026-12-20T05:31:57.389Z"
     },
     {
       "brand": "Dapagliflozin and Metformin Hydrochloride",
@@ -9926,7 +9926,7 @@
       "price": "—",
       "sourceUrl": "https://www.aurobindo.com/press-release",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-12T06:27:15.478Z"
+      "lastEnrichmentAttempt": "2026-12-20T05:31:56.116Z"
     },
     {
       "brand": "Ryaltris™",
@@ -14294,7 +14294,7 @@
       "price": null,
       "sourceUrl": "https://www.aurobindo.com/press-release/2026-06-22-lannett-acquisition",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-12T06:26:50.613Z"
+      "lastEnrichmentAttempt": "2026-12-20T05:31:51.030Z"
     },
     {
       "brand": "Tricium",
@@ -19558,7 +19558,7 @@
       "price": null,
       "sourceUrl": "https://www.aurobindo.com/press-release/2026-06-22-lannett-acquisition#",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-12T06:26:50.613Z"
+      "lastEnrichmentAttempt": "2026-12-20T05:31:52.306Z"
     },
     {
       "brand": "BrandA",
@@ -19670,7 +19670,7 @@
       "price": "₹35.9 / strip of 10 tablets",
       "sourceUrl": "https://www.wockhardt.com/press-release/2023-acquisition-biopharma",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-13T07:04:40.428Z"
+      "lastEnrichmentAttempt": "2026-12-20T05:31:58.662Z"
     },
     {
       "brand": "Partnership with Generic MediTech",
@@ -19686,7 +19686,7 @@
       "price": null,
       "sourceUrl": "https://www.wockhardt.com/press-release/2023-in-license-generic",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-13T07:04:40.428Z"
+      "lastEnrichmentAttempt": "2026-12-20T05:31:59.932Z"
     },
     {
       "brand": "NewMoleculeX",
