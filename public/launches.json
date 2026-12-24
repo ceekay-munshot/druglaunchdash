@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:26:32.572Z",
+  "generatedAt": "2026-12-24T06:36:28.098Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -2790,7 +2790,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.com/press-release-triclip-launch-india.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:30.677Z"
+      "lastEnrichmentAttempt": "2026-12-24T06:36:26.821Z"
     },
     {
       "brand": "XIENCE Skypoint",
@@ -4630,7 +4630,7 @@
       "price": "Rs 1,200 / strip",
       "sourceUrl": "https://www.wockhardt.com/press-release/vazquez-launch",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:20.636Z"
+      "lastEnrichmentAttempt": "2026-12-24T06:36:22.992Z"
     },
     {
       "brand": "XIENCE Skypoint Stent",
@@ -7126,7 +7126,7 @@
       "price": "null",
       "sourceUrl": "https://www.wockhardt.com/press-release/wockhardt-acquires-generic-drug-portfolio",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:07.964Z"
+      "lastEnrichmentAttempt": "2026-12-24T06:36:17.896Z"
     },
     {
       "brand": "XIENCE Skypoint™ Stent",
@@ -10070,7 +10070,7 @@
       "price": "—",
       "sourceUrl": "https://www.wockhardt.com/press-release/wockhardt-acquires-generic-drug-portfolio#content",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:15.383Z"
+      "lastEnrichmentAttempt": "2026-12-24T06:36:20.445Z"
     },
     {
       "brand": "Vazquez",
@@ -10086,7 +10086,7 @@
       "price": "Rs 1,200 / injection",
       "sourceUrl": "https://www.wockhardt.com/press-release/vazquez-launch",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:27.962Z"
+      "lastEnrichmentAttempt": "2026-12-24T06:36:25.546Z"
     },
     {
       "brand": "XIENCE Skypoint™ Stent",
@@ -14470,7 +14470,7 @@
       "price": null,
       "sourceUrl": "https://www.wockhardt.com/press-release/wockhardt-acquires-generic-drug-portfolio",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:17.269Z"
+      "lastEnrichmentAttempt": "2026-12-24T06:36:21.718Z"
     },
     {
       "brand": "Yuvezzi",
@@ -20038,7 +20038,7 @@
       "price": "—",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsPressReleaseAgilux15032026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-15T05:05:49.137Z"
+      "lastEnrichmentAttempt": "2026-12-24T06:36:15.343Z"
     },
     {
       "brand": "Wockhardt Acquires Aster Pharmaceuticals",
@@ -20054,7 +20054,7 @@
       "price": "null",
       "sourceUrl": "https://www.wockhardt.com/press-release/company-acquisition",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:06.457Z"
+      "lastEnrichmentAttempt": "2026-12-24T06:36:16.617Z"
     },
     {
       "brand": "Wockhardt Generic Drug Portfolio",
@@ -20070,7 +20070,7 @@
       "price": "null",
       "sourceUrl": "https://www.wockhardt.com/press-release/wockhardt-acquires-generic-drug-portfolio#content",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:07.964Z"
+      "lastEnrichmentAttempt": "2026-12-24T06:36:19.168Z"
     },
     {
       "brand": "Vazquez",
@@ -20086,7 +20086,7 @@
       "price": "Rs 84,375 / injection",
       "sourceUrl": "https://www.wockhardt.com/press-release/vazquez-launch",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:20.636Z"
+      "lastEnrichmentAttempt": "2026-12-24T06:36:24.268Z"
     },
     {
       "brand": "Mankind's New Drug",
