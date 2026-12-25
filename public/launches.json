@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:36:28.098Z",
+  "generatedAt": "2026-12-25T06:50:28.035Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -1350,7 +1350,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/abbott-introduces-its-most-advanced-drug-eluting-stent-xience-skypoint-in-india.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:57.708Z"
+      "lastEnrichmentAttempt": "2026-12-25T06:50:18.100Z"
     },
     {
       "brand": "Extensior®",
@@ -2806,7 +2806,7 @@
       "price": null,
       "sourceUrl": "https://www.cardiovascular.abbott/us/en/hcp/products/percutaneous-coronary-intervention/xience-family/xience-skypoint.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-15T05:07:04.662Z"
+      "lastEnrichmentAttempt": "2026-12-25T06:50:19.316Z"
     },
     {
       "brand": "FreeStyle Libre 2 Plus",
@@ -4646,7 +4646,7 @@
       "price": null,
       "sourceUrl": "https://www.cardiovascular.abbott/us/en/hcp/products/percutaneous-coronary-intervention/xience-family/xience-skypoint.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-16T04:54:05.733Z"
+      "lastEnrichmentAttempt": "2026-12-25T06:50:26.797Z"
     },
     {
       "brand": "Lingo",
@@ -7142,7 +7142,7 @@
       "price": null,
       "sourceUrl": "https://www.cardiovascular.abbott/us/en/hcp/products/percutaneous-coronary-intervention/xience-family/xience-skypoint.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-16T04:54:02.622Z"
+      "lastEnrichmentAttempt": "2026-12-25T06:50:25.584Z"
     },
     {
       "brand": "Libre Duo and Libre Duo 10 Day",
@@ -14486,7 +14486,7 @@
       "price": null,
       "sourceUrl": "https://www.lupin.com/media/press-releases/lupin-and-tenpoint-therapeutics-announce-strategic-partnership-to-commercialize-yuvezzi-in-the-european-union-the-united-kingdom-switzerland-norway-and-iceland",
       "buyer": "Lupin",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:41.524Z"
+      "lastEnrichmentAttempt": "2026-12-25T06:50:15.673Z"
     },
     {
       "brand": "Wockhardt Acquires XYZ Pharma",
@@ -14502,7 +14502,7 @@
       "price": "—",
       "sourceUrl": "https://www.wockhardt.com/press-release/acquisition-xyz-pharma",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-15T05:06:50.907Z"
+      "lastEnrichmentAttempt": "2026-12-25T06:50:16.887Z"
     },
     {
       "brand": "ADQUEYTM",
@@ -20102,7 +20102,7 @@
       "price": "Rs 1,200 / pack",
       "sourceUrl": "https://www.mankindpharma.com/75Q0uK9hdG6xdNMOfI15kFQDBrjnseomQofZnHR_ing=.html",
       "buyer": "Mankind Pharma",
-      "lastEnrichmentAttempt": "2026-10-16T04:52:08.401Z"
+      "lastEnrichmentAttempt": "2026-12-25T06:50:20.529Z"
     },
     {
       "brand": "Taj Pharmaceuticals' Covinex",
@@ -20118,7 +20118,7 @@
       "price": "null",
       "sourceUrl": "https://www.tajpharma.com/press-release-covinex-launch",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-16T04:52:48.236Z"
+      "lastEnrichmentAttempt": "2026-12-25T06:50:21.743Z"
     },
     {
       "brand": "Zydus Cadila's Dextromethorphan",
@@ -20182,7 +20182,7 @@
       "price": "₹4895 / bottle of 21 capsules",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsPressReleaseEugia04032026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-16T04:53:50.853Z"
+      "lastEnrichmentAttempt": "2026-12-25T06:50:23.144Z"
     },
     {
       "brand": "Wockhardt Biotech",
@@ -20246,7 +20246,7 @@
       "price": "₹2.1 / strip of 10 tablets",
       "sourceUrl": "https://www.wockhardt.com/investor/press-release-company-acquisition",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-16T04:54:01.118Z"
+      "lastEnrichmentAttempt": "2026-12-25T06:50:24.359Z"
     },
     {
       "brand": "Lingo Glucose System",
