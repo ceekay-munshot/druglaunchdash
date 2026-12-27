@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:31:08.537Z",
+  "generatedAt": "2026-12-27T06:22:07.805Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -1430,7 +1430,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/abbott-introduces-tactiflex-sensor-enabled-ablation-catheter-in-india-for-treatment-of-abnormal-heart-rhythms.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-17T04:57:03.199Z"
+      "lastEnrichmentAttempt": "2026-12-27T06:22:04.052Z"
     },
     {
       "brand": "Navitor™ Vision",
@@ -1446,7 +1446,7 @@
       "price": "null",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/abbott-introduces-navitor-vision-in-india-the-next-generation-of-heart-valve-technology-designed-to-treat-aortic-stenosis.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-17T04:57:11.340Z"
+      "lastEnrichmentAttempt": "2026-12-27T06:22:05.302Z"
     },
     {
       "brand": "PneumoShield 14",
@@ -2838,7 +2838,7 @@
       "price": null,
       "sourceUrl": "https://www.abbott.com/",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-17T04:57:18.860Z"
+      "lastEnrichmentAttempt": "2026-12-27T06:22:06.553Z"
     },
     {
       "brand": "Drug A",
@@ -4662,7 +4662,7 @@
       "price": "—",
       "sourceUrl": "https://abbott.mediaroom.com/2026-05-27-Abbott-secures-CE-Mark-for-worlds-first-dual-glucose-ketone-sensing-technology-for-people-with-diabetes",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-17T04:56:43.253Z"
+      "lastEnrichmentAttempt": "2026-12-27T06:21:59.050Z"
     },
     {
       "brand": "Lingo Glucose System",
@@ -7158,7 +7158,7 @@
       "price": "—",
       "sourceUrl": "https://abbott.mediaroom.com/2026-05-27-Abbott-secures-CE-Mark-for-worlds-first-dual-glucose-ketone-sensing-technology-for-people-with-diabetes",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-17T04:56:53.043Z"
+      "lastEnrichmentAttempt": "2026-12-27T06:22:01.554Z"
     },
     {
       "brand": "Aspire",
@@ -7222,7 +7222,7 @@
       "price": "—",
       "sourceUrl": "https://www.wockhardt.com/press-release2",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-17T04:56:56.401Z"
+      "lastEnrichmentAttempt": "2026-12-27T06:22:02.805Z"
     },
     {
       "brand": "Mylab Discovery Solutions",
@@ -10214,7 +10214,7 @@
       "price": "—",
       "sourceUrl": "https://abbott.mediaroom.com/2026-05-27-Abbott-secures-CE-Mark-for-worlds-first-dual-glucose-ketone-sensing-technology-for-people-with-diabetes",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-17T04:56:49.972Z"
+      "lastEnrichmentAttempt": "2026-12-27T06:22:00.302Z"
     },
     {
       "brand": "Lingo Glucose System",
@@ -20422,7 +20422,7 @@
       "price": null,
       "sourceUrl": "https://www.drreddys.com/news/2023-07-12-in-license",
       "buyer": "Dr. Reddy's",
-      "lastEnrichmentAttempt": "2026-10-17T04:55:11.533Z"
+      "lastEnrichmentAttempt": "2026-12-27T06:21:55.297Z"
     },
     {
       "brand": "ADQUEY",
@@ -20486,7 +20486,7 @@
       "price": "Rs 5,500 / strip",
       "sourceUrl": "https://www.wockhardt.com/press-releases/zyroxa-launch",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-17T04:56:41.747Z"
+      "lastEnrichmentAttempt": "2026-12-27T06:21:56.547Z"
     },
     {
       "brand": "Woktrac",
@@ -20518,7 +20518,7 @@
       "price": null,
       "sourceUrl": "https://www.wockhardt.com/press-releases/wokalect-inlicense",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-17T04:56:41.747Z"
+      "lastEnrichmentAttempt": "2026-12-27T06:21:57.796Z"
     },
     {
       "brand": "Alkem's New Drug",
