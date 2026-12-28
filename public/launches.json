@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:22:07.805Z",
+  "generatedAt": "2026-12-28T07:16:26.859Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -10230,7 +10230,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.com/content/dam/corp/abbottglobal/en-us/global/Generic-PR-Lingo-Glucose-System-2026.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-17T04:57:25.437Z"
+      "lastEnrichmentAttempt": "2026-12-28T07:16:14.103Z"
     },
     {
       "brand": "Alkem's novel antibiotic",
@@ -10246,7 +10246,7 @@
       "price": "—",
       "sourceUrl": "https://m.economictimes.com/industry/healthcare/biotech/healthcare/alkem-labs-to-grow-chronic-therapies-to-drive-future-growth-md/amp_articleshow/100775508.cms",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-17T04:57:35.348Z"
+      "lastEnrichmentAttempt": "2026-12-28T07:16:15.377Z"
     },
     {
       "brand": "Alkem eye care products",
@@ -10262,7 +10262,7 @@
       "price": "₹283 / packet of 5 ml",
       "sourceUrl": "https://health.economictimes.indiatimes.com/news/pharma/drug-approvals-launches/alkem-forays-into-ophthalmology-with-launch-of-eye-care-products/101642253",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-17T04:57:46.257Z"
+      "lastEnrichmentAttempt": "2026-12-28T07:16:16.669Z"
     },
     {
       "brand": "Wokadine",
@@ -20550,7 +20550,7 @@
       "price": null,
       "sourceUrl": "https://www.alkemlabs.com/press-release/xyz-pharma-acquisition",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-18T05:01:34.293Z"
+      "lastEnrichmentAttempt": "2026-12-28T07:16:17.940Z"
     },
     {
       "brand": "Xylosyn",
@@ -20646,7 +20646,7 @@
       "price": "₹176 / box of 1 test kit",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/abbott-launches-panbio-covid-19-antigen-self-test-in-india.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-18T05:03:23.732Z"
+      "lastEnrichmentAttempt": "2026-12-28T07:16:19.215Z"
     },
     {
       "brand": "Amplatzer Piccolo™ Occluder",
@@ -20662,7 +20662,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/abbott-launches-new-device-in-india-for-treatment-of-premature-babies-and-newborns-with-a-life-threatening-opening-in-their-hearts.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-18T05:03:23.732Z"
+      "lastEnrichmentAttempt": "2026-12-28T07:16:20.489Z"
     },
     {
       "brand": "IVF Treatment",
@@ -20678,7 +20678,7 @@
       "price": "₹829 / vial of 1 injection",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/new-study-results-may-lead-to-a-new-standard-of-care-for-in-vitro-fertilization-treatment.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-18T05:03:23.732Z"
+      "lastEnrichmentAttempt": "2026-12-28T07:16:21.763Z"
     },
     {
       "brand": "Brufen Power Spray",
@@ -20694,7 +20694,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/abbotts-new-brufen-power-spray-film-highlights-the-power-of-targeted-pain-relief.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-18T05:03:23.732Z"
+      "lastEnrichmentAttempt": "2026-12-28T07:16:23.039Z"
     },
     {
       "brand": "ADQUEY (difamilast 1%)",
@@ -20726,7 +20726,7 @@
       "price": null,
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsLnnettPR22062026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-18T05:03:44.127Z"
+      "lastEnrichmentAttempt": "2026-12-28T07:16:24.313Z"
     },
     {
       "brand": "COVID-19 Hyperimmune Globulin",
@@ -20742,7 +20742,7 @@
       "price": "₹1350 / bottle of 10 ml solution for infusion",
       "sourceUrl": "https://www.intaspharma.com/media",
       "buyer": "Intas",
-      "lastEnrichmentAttempt": "2026-10-18T05:03:55.295Z"
+      "lastEnrichmentAttempt": "2026-12-28T07:16:25.588Z"
     },
     {
       "brand": "Wockhardt Diabetes Care",
