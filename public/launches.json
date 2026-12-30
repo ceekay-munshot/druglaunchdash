@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:35:54.956Z",
+  "generatedAt": "2026-12-30T07:04:23.694Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -2902,7 +2902,7 @@
       "price": "—",
       "sourceUrl": "https://sunpharma.com/wp-content/uploads/2020/12/Press-Release-Sun-Pharma-Launch-of-Drizalma-Sprinkle-in-the-US.pdf",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-18T05:05:02.142Z"
+      "lastEnrichmentAttempt": "2026-12-30T07:04:12.364Z"
     },
     {
       "brand": "Vancomycin injection",
@@ -2950,7 +2950,7 @@
       "price": "null",
       "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cci-approves-corona-remedies-glaxosmithkline-deal/articleshow/57523962.cms?from=mdr",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-19T05:12:10.945Z"
+      "lastEnrichmentAttempt": "2026-12-30T07:04:22.438Z"
     },
     {
       "brand": "Ryaltris",
@@ -14518,7 +14518,7 @@
       "price": "—",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/Adquey-(Difamilast)_NDA%20Approval_PressRelease_13-Feb-26.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-18T05:05:06.754Z"
+      "lastEnrichmentAttempt": "2026-12-30T07:04:13.623Z"
     },
     {
       "brand": "Glenmark",
@@ -14550,7 +14550,7 @@
       "price": "Rs 10,000 / vial",
       "sourceUrl": "https://www.wockhardt.com/press-releases/bioconjugate-launch",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-18T05:05:12.159Z"
+      "lastEnrichmentAttempt": "2026-12-30T07:04:14.880Z"
     },
     {
       "brand": "Wockhardt’s Insulin Glargine",
@@ -14582,7 +14582,7 @@
       "price": "₹157 / strip of 10 tablets",
       "sourceUrl": "https://www.wockhardt.com/press-releases/xyz-pharma-acquisition",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-19T05:12:02.112Z"
+      "lastEnrichmentAttempt": "2026-12-30T07:04:21.173Z"
     },
     {
       "brand": "FluGuard",
@@ -20838,7 +20838,7 @@
       "price": "—",
       "sourceUrl": "https://www.wockhardt.com/press-release/acquisition-xyz-pharmaceuticals-2023#content",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-18T05:04:55.320Z"
+      "lastEnrichmentAttempt": "2026-12-30T07:04:11.103Z"
     },
     {
       "brand": "Phenobarbital Sodium Powder",
@@ -20854,7 +20854,7 @@
       "price": "—",
       "sourceUrl": "https://sunpharma.com/wp-content/uploads/2022/11/Sun-Pharma-and-SPARC-enter-into-a-license-agreement-for-commercialization-of-phenobarbital-in-the-US.pdf",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-19T05:09:15.603Z"
+      "lastEnrichmentAttempt": "2026-12-30T07:04:16.138Z"
     },
     {
       "brand": "NewDrugXYZ",
@@ -20934,7 +20934,7 @@
       "price": "₹6.1 / vial of 1 injection",
       "sourceUrl": "https://www.alkemlabs.com/press-releases/alkem_acquisition",
       "buyer": "Alkem",
-      "lastEnrichmentAttempt": "2026-10-19T05:09:36.502Z"
+      "lastEnrichmentAttempt": "2026-12-30T07:04:17.397Z"
     },
     {
       "brand": "Alkem In-License Product",
@@ -21014,7 +21014,7 @@
       "price": "—",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/Adquey-(Difamilast)_NDA%20Approval_PressRelease_13-Feb-26.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-19T05:11:40.577Z"
+      "lastEnrichmentAttempt": "2026-12-30T07:04:18.657Z"
     },
     {
       "brand": "Wockhardt's New Vaccine",
@@ -21030,7 +21030,7 @@
       "price": "Rs 2,500 / vial",
       "sourceUrl": "https://www.wockhardt.com/press-release/2023-new-vaccine-launch",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-19T05:12:00.606Z"
+      "lastEnrichmentAttempt": "2026-12-30T07:04:19.913Z"
     },
     {
       "brand": "Wockhardt Acquires Generic Line",
