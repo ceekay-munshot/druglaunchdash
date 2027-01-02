@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:30:42.706Z",
+  "generatedAt": "2027-01-02T06:58:15.453Z",
   "rowCount": 1714,
   "rows": [
     {
@@ -1638,7 +1638,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.in/media-center/press-releases/abbott-launches-next-generation-xience-sierra-stent-in-india-offering-cardiologists-a-new-level-of-care-and-precision.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-20T05:13:40.213Z"
+      "lastEnrichmentAttempt": "2027-01-02T06:58:02.701Z"
     },
     {
       "brand": "Dapagliflozin Tablets",
@@ -1670,7 +1670,7 @@
       "price": "₹190 / strip of 10 (B 29)",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsPressReleaseCurateq06042026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-21T05:14:32.784Z"
+      "lastEnrichmentAttempt": "2027-01-02T06:58:10.356Z"
     },
     {
       "brand": "valsartan",
@@ -7398,7 +7398,7 @@
       "price": "—",
       "sourceUrl": "https://www.abbott.com/press-releases/xiience-sierra-launch-india.html",
       "buyer": "Abbott India",
-      "lastEnrichmentAttempt": "2026-10-20T05:13:46.664Z"
+      "lastEnrichmentAttempt": "2027-01-02T06:58:03.976Z"
     },
     {
       "brand": "Omalizumab Biosimilar BP11",
@@ -10438,7 +10438,7 @@
       "price": "₹122 / strip of 4 tablets",
       "sourceUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cci-approves-corona-remedies-glaxosmithkline-deal/articleshow/57523962.cms?from=mdr",
       "buyer": "Corona Remedies",
-      "lastEnrichmentAttempt": "2026-10-21T05:14:38.505Z"
+      "lastEnrichmentAttempt": "2027-01-02T06:58:11.632Z"
     },
     {
       "brand": "Adcock Ingram Holdings",
@@ -10470,7 +10470,7 @@
       "price": "Rs 1,500 / injection",
       "sourceUrl": "https://www.wockhardt.com/press-releases/new-injectable-drug-launch",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-21T05:14:48.689Z"
+      "lastEnrichmentAttempt": "2027-01-02T06:58:12.905Z"
     },
     {
       "brand": "Wockhardt Acquires Generic Brand from Competitor",
@@ -10502,7 +10502,7 @@
       "price": "—",
       "sourceUrl": "https://www.wockhardt.com/press-releases/co-marketing-agreement",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-21T05:14:54.978Z"
+      "lastEnrichmentAttempt": "2027-01-02T06:58:14.179Z"
     },
     {
       "brand": "Cipla's New Diabetes Drug Comet",
@@ -21334,7 +21334,7 @@
       "price": "—",
       "sourceUrl": "https://sunpharma.com/wp-content/uploads/2022/11/Sun-Pharma-and-SPARC-enter-into-a-license-agreement-for-commercialization-of-phenobarbital-in-the-US.pdf",
       "buyer": "Sun Pharma",
-      "lastEnrichmentAttempt": "2026-10-21T05:11:55.816Z"
+      "lastEnrichmentAttempt": "2027-01-02T06:58:05.253Z"
     },
     {
       "brand": "Drug Y",
@@ -21430,7 +21430,7 @@
       "price": "₹154 / strip of 10 tablets",
       "sourceUrl": "https://www.aurobindo.com/api/uploads/corporateannouncements/LtrToSEsPressReleaseBrazilMSD24072026.pdf",
       "buyer": "Aurobindo",
-      "lastEnrichmentAttempt": "2026-10-21T05:14:10.670Z"
+      "lastEnrichmentAttempt": "2027-01-02T06:58:06.528Z"
     },
     {
       "brand": "Wockhardt's New Diabetes Medication",
@@ -21462,7 +21462,7 @@
       "price": null,
       "sourceUrl": "https://www.wockhardt.com/press-release/acquisition-of-xyz-pharmaceuticals",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-21T05:14:31.278Z"
+      "lastEnrichmentAttempt": "2027-01-02T06:58:07.809Z"
     },
     {
       "brand": "In-Licensing of ABC Drug",
@@ -21478,7 +21478,7 @@
       "price": null,
       "sourceUrl": "https://www.wockhardt.com/press-release/in-licensing-of-abc-drug",
       "buyer": "Wockhardt",
-      "lastEnrichmentAttempt": "2026-10-21T05:14:31.278Z"
+      "lastEnrichmentAttempt": "2027-01-02T06:58:09.083Z"
     },
     {
       "brand": "Wockhardt’s latest NCE",
